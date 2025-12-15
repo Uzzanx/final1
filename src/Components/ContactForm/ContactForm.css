@@ -1,0 +1,18 @@
+.contact-form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.contact-form-button{
+    padding: 10px 10px;
+
+}
+.contact-form-button:hover{
+    background-color: blue;
+    color: aliceblue;
+
+}
+.contact-form-input{
+    flex: 1;
+    padding: 10;
+}

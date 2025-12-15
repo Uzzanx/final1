@@ -1,0 +1,15 @@
+.contact-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid;
+}
+.contact-item-name{
+    font-weight: 100;
+}
+.contact-item-delete{
+    color: aliceblue;
+}
+.contact-item-delete:hover{
+    background-color: red;
+}
